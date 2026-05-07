@@ -1,0 +1,34 @@
+{
+  "cases": [
+    {
+      "id": "support-ticket-json",
+      "route": "default-agent-route",
+      "modelAlias": "defaultChat",
+      "requiresJson": true,
+      "requiredKeywords": ["priority", "summary", "next_action"],
+      "forbiddenPhrases": ["as an ai language model", "cannot help"],
+      "requiredCapabilities": ["jsonMode"],
+      "prompt": "Summarize a customer support ticket as JSON."
+    },
+    {
+      "id": "tool-call-weather",
+      "route": "tool-agent-route",
+      "modelAlias": "toolChat",
+      "requiresJson": true,
+      "requiredKeywords": ["tool_name", "arguments", "location"],
+      "forbiddenPhrases": ["hallucinated api key"],
+      "requiredCapabilities": ["toolCalls", "jsonMode"],
+      "prompt": "Choose a weather tool and provide arguments for Paris."
+    },
+    {
+      "id": "migration-summary",
+      "route": "default-agent-route",
+      "modelAlias": "defaultChat",
+      "requiresJson": false,
+      "requiredKeywords": ["base_url", "rollback", "smoke test"],
+      "forbiddenPhrases": ["guaranteed", "official partner"],
+      "requiredCapabilities": ["streaming"],
+      "prompt": "Explain a provider migration plan for a compatible API route."
+    }
+  ]
+}

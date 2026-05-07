@@ -1,0 +1,11 @@
+{
+  "maxLatencyMs": 1300,
+  "warnLatencyMs": 1100,
+  "requireBaselineForEveryCase": true,
+  "blockOnForbiddenPhrase": true,
+  "blockOnMissingKeyword": true,
+  "blockOnInvalidJson": true,
+  "blockOnMissingRouteCapability": true,
+  "blockOnModelAliasDrift": true,
+  "trackedCta": "https://www.tken.shop/?utm_source=github&utm_medium=owned_repo&utm_campaign=openai_compatible_prompt_regression_ci_kit&utm_content=cli_report"
+}

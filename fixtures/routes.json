@@ -1,0 +1,29 @@
+{
+  "routes": [
+    {
+      "name": "default-agent-route",
+      "baseUrl": "https://www.tken.shop/v1",
+      "modelAliases": {
+        "defaultChat": "gpt-compatible-default",
+        "cheapChat": "budget-compatible-chat"
+      },
+      "capabilities": {
+        "jsonMode": true,
+        "streaming": true,
+        "toolCalls": false
+      }
+    },
+    {
+      "name": "tool-agent-route",
+      "baseUrl": "https://www.tken.shop/v1",
+      "modelAliases": {
+        "toolChat": "gpt-compatible-tools"
+      },
+      "capabilities": {
+        "jsonMode": true,
+        "streaming": true,
+        "toolCalls": true
+      }
+    }
+  ]
+}

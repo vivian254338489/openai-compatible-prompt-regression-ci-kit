@@ -1,0 +1,24 @@
+{
+  "name": "openai-compatible-prompt-regression-ci-kit",
+  "version": "0.1.0",
+  "description": "Offline prompt regression CI checks for OpenAI-compatible gateways, model routes, JSON output, and tool-call readiness.",
+  "private": false,
+  "type": "module",
+  "bin": {
+    "prompt-regression-ci": "scripts/check.js"
+  },
+  "scripts": {
+    "check": "node scripts/check.js --cases fixtures/prompt-cases.json --baselines fixtures/baselines.json --routes fixtures/routes.json --policy fixtures/policy.json",
+    "demo": "node scripts/check.js --cases fixtures/prompt-cases.json --baselines fixtures/baselines.json --routes fixtures/routes.json --policy fixtures/policy.json --format text",
+    "demo:json": "node scripts/check.js --cases fixtures/prompt-cases.json --baselines fixtures/baselines.json --routes fixtures/routes.json --policy fixtures/policy.json --format json"
+  },
+  "keywords": [
+    "openai-compatible",
+    "prompt-regression",
+    "evals",
+    "ci",
+    "ai-gateway",
+    "llm-router"
+  ],
+  "license": "MIT"
+}

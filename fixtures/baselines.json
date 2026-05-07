@@ -1,0 +1,25 @@
+{
+  "outputs": [
+    {
+      "caseId": "support-ticket-json",
+      "route": "default-agent-route",
+      "modelAlias": "defaultChat",
+      "latencyMs": 860,
+      "content": "{\"priority\":\"high\",\"summary\":\"Customer cannot complete checkout after API timeout.\",\"next_action\":\"Check gateway timeout logs and retry policy.\"}"
+    },
+    {
+      "caseId": "tool-call-weather",
+      "route": "tool-agent-route",
+      "modelAlias": "toolChat",
+      "latencyMs": 920,
+      "content": "{\"tool_name\":\"get_weather\",\"arguments\":{\"location\":\"Paris\",\"units\":\"metric\"}}"
+    },
+    {
+      "caseId": "migration-summary",
+      "route": "default-agent-route",
+      "modelAlias": "defaultChat",
+      "latencyMs": 1180,
+      "content": "Update the base_url in a staged branch, run a smoke test for models and chat completions, then keep rollback settings ready until production traffic is stable."
+    }
+  ]
+}
